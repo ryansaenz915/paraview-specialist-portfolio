@@ -1,12 +1,6 @@
-﻿# Scientific Visualization (ParaView) Specialist Application
+﻿# Scientific Visualization (ParaView) Specialist Portfolio
 
-This repository contains my submission materials for the **Scientific Visualization (ParaView) Specialists** initiative.
-
-## Candidate Snapshot
-- **Name:** Ryan Saenz
-- **Current Job Title:** Senior Product Manager
-- **Current Employer:** Providence
-- **LinkedIn:** https://www.linkedin.com/in/ryan-saenz/
+This repository contains materials for the **Scientific Visualization (ParaView) Specialists** initiative.
 
 ## Focus Areas
 - Scientific and technical visualization workflows
@@ -21,4 +15,4 @@ This repository contains my submission materials for the **Scientific Visualizat
 ## Next Steps
 1. Update the years-of-experience field in `docs/survey-response.md`.
 2. Add 1-3 representative screenshots or short videos of visualization work.
-3. Submit the repository link with your application.
+3. Submit the repository link with your survey response.
