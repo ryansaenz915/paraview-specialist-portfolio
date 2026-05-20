@@ -1,11 +1,27 @@
-﻿# OS artifacts
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Editor/OS
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
 
-# Python
-__pycache__/
-*.pyc
-
-# Editor
-.vscode/
-.idea/
+# Generated assets
+data/generated/*
+!data/generated/.gitkeep
+examples/**/outputs/*
+!examples/**/outputs/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
